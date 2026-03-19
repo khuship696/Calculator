@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+<title>LUXE CALC</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calc-wrap">
+  <div class="calc">
+
+    <div class="header">
+      <span class="logo">LUXE CALC</span>
+      <div class="dots">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+
+    <div class="display">
+      <div class="history-line" id="history"></div>
+      <div class="main-num" id="mainNum">0</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="buttons">
+      <button class="btn btn-fn" data-a="clear">AC</button>
+      <button class="btn btn-fn" data-a="sign">±</button>
+      <button class="btn btn-fn" data-a="pct">%</button>
+      <button class="btn btn-op" data-a="op" data-op="÷">÷</button>
+
+      <button class="btn btn-num" data-a="d" data-v="7">7</button>
+      <button class="btn btn-num" data-a="d" data-v="8">8</button>
+      <button class="btn btn-num" data-a="d" data-v="9">9</button>
+      <button class="btn btn-op" data-a="op" data-op="×">×</button>
+
+      <button class="btn btn-num" data-a="d" data-v="4">4</button>
+      <button class="btn btn-num" data-a="d" data-v="5">5</button>
+      <button class="btn btn-num" data-a="d" data-v="6">6</button>
+      <button class="btn btn-op" data-a="op" data-op="−">−</button>
+
+      <button class="btn btn-num" data-a="d" data-v="1">1</button>
+      <button class="btn btn-num" data-a="d" data-v="2">2</button>
+      <button class="btn btn-num" data-a="d" data-v="3">3</button>
+      <button class="btn btn-op" data-a="op" data-op="+">+</button>
+
+      <button class="btn btn-num btn-zero" data-a="d" data-v="0">0</button>
+      <button class="btn btn-num" data-a="dot">.</button>
+      <button class="btn btn-eq" data-a="eq" id="eqBtn">=</button>
+    </div>
+
+    <div class="footer">
+      <div class="fline"></div>
+      <span class="ftxt">PREMIUM EDITION</span>
+      <div class="fline"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
